@@ -3,12 +3,17 @@
         "series_id": "0TPA7F48GEJVGD8KKM1NC6QQ9Q",
         "series_url": "https://www.primevideo.com/region/eu/detail/0TPA7F48GEJVGD8KKM1NC6QQ9Q",
         "title": "Spider-Noir",
+        "is_new_series": true,
+        "ranking": "#1 in action TV shows",
         "synopsis": "Private investigator Ben Reilly is hired on a couple of straightforward cases... until mobsters, monsters, and a mysterious femme fatale spin a web that brings him face to face with his former life as New York's only superhero: The Spider.",
         "genres": [
             "Action",
             "Drama",
             "Suspense"
         ],
+        "imdb_rating": 7.8,
+        "release_year": 2026,
+        "total_seasons_count": 1,
         "content_advisory": [
             "violence",
             "foul language",
@@ -84,11 +89,6 @@
             "中文（简体）",
             "中文（繁體）"
         ],
-        "release_year": 2026,
-        "imdb_rating": 7.8,
-        "ranking": "#1 in action TV shows",
-        "is_new_series": true,
-        "total_seasons_count": 1,
         "creators_and_cast": {
             "directors": [
                 "Harry Bradbeer",
